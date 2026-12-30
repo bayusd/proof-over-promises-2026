@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof Over Promises — My 2026 Archive</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--acc:#3fb950;--acc2:#58a6ff;--warn:#d29922}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:56px 20px 28px;text-align:center;background:radial-gradient(700px 300px at 50% -60px,#1f6feb55,transparent)}
+h1{font-size:clamp(30px,6vw,52px);margin:0 0 10px}header p{color:var(--muted);max-width:640px;margin:0 auto;line-height:1.6}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding:26px 16px 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;text-align:center;min-width:150px}
+.stat b{font-size:30px;display:block;color:var(--acc)}.stat span{color:var(--muted);font-size:13px}
+.filters{text-align:center;padding:22px 12px 4px}
+button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin:4px;cursor:pointer;font-size:14px}
+button.on{border-color:var(--acc);color:var(--acc)}
+main{max-width:820px;margin:0 auto;padding:26px 18px 10px}
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:26px}
+.ev{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.ev::before{content:"";position:absolute;left:-35px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--acc2);border:3px solid var(--bg)}
+.ev.win::before{background:var(--acc)}.ev.loss::before{background:var(--warn)}
+.ev time{color:var(--acc2);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.ev h3{margin:6px 0 8px;font-size:19px}.ev p{margin:0;color:var(--muted);line-height:1.65}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-top:12px;color:var(--muted)}
+section.letter{max-width:820px;margin:10px auto 50px;padding:0 18px}
+.letter .box{background:linear-gradient(160deg,#13233d,#161b22);border:1px solid #1f6feb66;border-radius:16px;padding:26px 28px;line-height:1.75}
+.letter h2{margin-top:0}.letter small{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:0 16px 44px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Proof Over Promises</h1>
+<p>My 2026 archive: one goal, pursued from a phone in Indonesia — build real income from free online work, and never claim anything is done without evidence. The wins, the duplicates, and the lessons, in order.</p>
+</header>
+<div class="stats">
+<div class="stat"><b>1</b><span>goal all year</span></div>
+<div class="stat"><b>55+</b><span>tests in one report</span></div>
+<div class="stat"><b>2</b><span>bugs fixed upstream</span></div>
+<div class="stat"><b>0</b><span>shortcuts taken</span></div>
+</div>
+<div class="filters" id="filters">
+<button class="on" data-f="all">All</button><button data-f="win">Wins</button><button data-f="loss">Hard lessons</button><button data-f="habit">Habits</button>
+</div>
+<main><div class="tl" id="tl"></div></main>
+<section class="letter">
+<div class="box">
+<h2>A letter to my 2027 self</h2>
+<p>Dear 2027 self,</p>
+<p>I am writing from December 2026 to remember how this year really went. I set one goal: to build income from free online work. I stayed honest with myself. Many reports ended as duplicates and paid nothing. Still, I reported Litecoin Core wallet bugs with measured reproduction data, and a maintainer fixed two of them. Along the way, I learned to demand proof before claiming anything done. Above all, I kept a daily streak of writing and shipping. Carry that steady habit forward.</p>
+<p>Warmly,<br>Your 2026 self</p>
+<small>Drafted with Google AI (Gemini) from my own milestone notes, then edited by me. The prompt and generation script are in the repository.</small>
+</div>
+</section>
+<footer>Built for the DEV New Year Challenge · Data: my own 2026 notes · No trackers, no backend</footer>
+<script>
+const events=[
+{d:"November 2026",t:"One goal, written down",k:"habit",p:"I stopped chasing everything at once and set a single goal: build income from free online work — quests, testing programs, bug bounties, writing. Free only. If it needs a deposit, it is not for me."},
+{d:"November 2026",t:"First real payout landed",k:"win",p:"Small, but real money from online work reached my bank account for the first time. That changed the goal from a wish into a system I could repeat."},
+{d:"December 2026",t:"The duplicate wall",k:"loss",p:"Report after report came back as duplicate or known issue. Weeks of work, zero payout. The lesson hurt and stuck: check prior work first, and never count volume as income."},
+{d:"10 December 2026",t:"55 tests, one honest report",k:"win",p:"For a Litecoin Core testing campaign I ran 55+ regression tests, filed one new bug, and reproduced ten known ones with measured data — exact depths, exact amounts, exact error windows."},
+{d:"December 2026",t:"Proof discipline, permanent",k:"habit",p:"New rule for everything: no status without a live check, no 'done' without evidence, no severity without reproduction. Candidates, proven findings, and dead ends get labeled as what they are."},
+{d:"27 December 2026",t:"Strangers reproduced my findings",k:"win",p:"Other testers independently confirmed my Litecoin reports on their own machines, including the official Windows binary. Independent reproduction is the best review a bug report can get."},
+{d:"30 December 2026",t:"Fixed upstream",k:"win",p:"A Litecoin maintainer closed two of my issues as completed, with a fix commit. Not a payout — proof that measured, root-cause reports get acted on. That is the standard I want to keep."},
+{d:"All year",t:"The streak",k:"habit",p:"Write, ship, check, repeat. A four-week writing streak badge sounds small; the habit behind it is the whole engine. 2027 gets the same engine, aimed better."}
+];
+const tl=document.getElementById('tl');
+function render(f){tl.innerHTML=events.filter(e=>f==='all'||e.k===f).map(e=>
+`<article class="ev ${e.k}"><time>${e.d}</time><h3>${e.t}</h3><p>${e.p}</p><span class="tag">${e.k==='win'?'Win':e.k==='loss'?'Hard lesson':'Habit'}</span></article>`).join('');}
+render('all');
+document.getElementById('filters').addEventListener('click',e=>{
+ if(e.target.tagName!=='BUTTON')return;
+ document.querySelectorAll('#filters button').forEach(b=>b.classList.remove('on'));
+ e.target.classList.add('on');render(e.target.dataset.f);});
+</script>
+</body>
+</html>
